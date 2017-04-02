@@ -1,1 +1,1 @@
-Welcome to the tallerify-catalog wiki!
+Welcome to the Tallerify Catalog wiki!
